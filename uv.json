@@ -1,0 +1,12 @@
+{
+  "name": "meritlist",
+  "version": "0.1.0",
+  "description": "Merit list preparation application with SQLite persistence and Excel upload.",
+  "scripts": {
+    "start": "python meritlist/main.py",
+    "test": "pytest"
+  },
+  "deps": {
+    "openpyxl": "^3.1.0"
+  }
+}
